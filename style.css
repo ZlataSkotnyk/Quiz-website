@@ -1,0 +1,84 @@
+body {
+    margin: auto;
+    background-image: url("img/sunset-stars-night-sky-synthwave-abstract-digital-art-hd-wallpaper-uhdpaper.com-625@2@a.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+    color: rgb(252, 185, 207);
+}
+
+h1 {
+    font-size: 60px;
+    letter-spacing: 5px;
+    font-family: "Barrio", sans-serif;
+    margin-bottom: 0px;
+}
+
+h2 {
+    font-family: "Kranky", serif;
+}
+
+p {
+    font-size: 23px;
+    margin-top: 5px;
+    margin-bottom: 30px;
+}
+
+label {
+    color: rgb(204, 149, 255);
+    font-size: 20px;
+
+}
+
+.conteiner1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 1000px;
+    height: 100%;
+    background-color: rgb(128, 0, 128, 0.8);
+}
+
+.conteiner2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+button {
+    background-color: rgb(62, 2, 131);
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 18px;
+    font-family: monospace;
+    color: rgb(252, 166, 226);
+    padding: 20px;
+    margin-left: 10px;
+    text-align: center;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgba(175, 28, 243, 0.8);
+}
+
+#result {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    font-size: 60px;
+    font-weight: bold;
+    font-family: "Kranky", serif;
+    text-align: center;
+    color: rgb(252, 185, 207);
+}
